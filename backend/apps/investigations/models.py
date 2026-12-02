@@ -160,3 +160,5 @@ class InvestigationHistory(TimeStampedModel):
     class Meta:
         db_table = "investigation_history"
         ordering = ["created_at"]
+
+# Immutable case timeline tracked via InvestigationHistory
