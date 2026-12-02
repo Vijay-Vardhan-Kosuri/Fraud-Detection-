@@ -411,3 +411,5 @@ class Command(BaseCommand):
             metadata={"synthetic_transactions": len(created_txs)},
         )
         self.stdout.write(self.style.SUCCESS("FraudGuard seeding complete!"))
+
+# Synthetic demo data marker: all seeded customers/transactions carry is_synthetic=True
