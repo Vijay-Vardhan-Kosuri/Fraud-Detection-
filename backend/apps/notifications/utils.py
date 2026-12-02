@@ -36,3 +36,5 @@ def create_notification(
             )
         )
     return created
+
+# Institution-isolated notification dispatch filters active recipients by role
