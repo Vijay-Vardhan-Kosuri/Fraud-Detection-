@@ -168,3 +168,5 @@ MAX_LOGIN_ATTEMPTS = int(os.getenv("MAX_LOGIN_ATTEMPTS", "5"))
 LOCKOUT_MINUTES = int(os.getenv("LOCKOUT_MINUTES", "15"))
 DATA_RETENTION_DAYS = int(os.getenv("DATA_RETENTION_DAYS", "365"))
 DEFAULT_CURRENCY = os.getenv("DEFAULT_CURRENCY", "INR")
+
+# Scoped rate limits verified for login, password_reset, and import_upload
