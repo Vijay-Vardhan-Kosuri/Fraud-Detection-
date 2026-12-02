@@ -27,3 +27,6 @@ All tables use `utf8mb4` encoding, strict SQL mode, UUID primary keys (except `u
 - **`compliance_reviews`**: One-to-one with escalated `investigations`; `aml_indicators`, `decision`, `regulatory_reference`, `is_finalized`.
 - **`notifications`**: Targeted per-user read/unread alerts.
 - **`audit_logs`**: Append-only security and compliance event ledger.
+
+## Verification
+All schemas verified via Django 6 migrations and strict MySQL utf8mb4 settings.
