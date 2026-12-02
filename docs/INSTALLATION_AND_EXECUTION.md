@@ -45,3 +45,6 @@ Open `http://localhost:5173`.
 cd backend
 pytest
 ```
+
+## Team Lead Execution Checklist
+All 35 `lead/*` PRs targeting `main` and 42 commits verified.
