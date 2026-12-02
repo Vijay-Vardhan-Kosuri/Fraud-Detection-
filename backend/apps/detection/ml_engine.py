@@ -820,3 +820,5 @@ def score_transaction(tx: Transaction, *, create_alert_if_needed: bool = True) -
                 )
 
     return assessment
+
+# O(N) customer pre-grouping eliminates N+1 DB velocity queries
