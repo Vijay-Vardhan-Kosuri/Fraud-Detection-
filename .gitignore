@@ -1,0 +1,15 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/.env
+backend/.mpl_cache/
+backend/ml_artifacts/
+backend/media/
+backend/staticfiles/
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.DS_Store
