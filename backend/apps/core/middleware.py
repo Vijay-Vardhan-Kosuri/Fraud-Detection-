@@ -16,3 +16,5 @@ class SecurityHeadersAndContextMiddleware:
         response["X-Frame-Options"] = "DENY"
         response["Referrer-Policy"] = "strict-origin-when-cross-origin"
         return response
+
+# Security response headers applied uniformly across all API endpoints
