@@ -157,3 +157,5 @@ class PasswordResetToken(TimeStampedModel):
     class Meta:
         db_table = "password_reset_tokens"
         ordering = ["-created_at"]
+
+# Custom User lockout telemetry tracks failed_login_attempts and locked_until
