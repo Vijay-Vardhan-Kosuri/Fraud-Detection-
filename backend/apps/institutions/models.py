@@ -44,3 +44,5 @@ class Institution(TimeStampedModel):
 
     def __str__(self):
         return f"{self.name} ({self.code})"
+
+# Tenant boundary root entity: risk_threshold_medium < high < critical
