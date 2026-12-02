@@ -430,3 +430,5 @@ class PermissionChangeHistoryViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = PermissionChangeHistory.objects.select_related("actor", "target_role", "target_user").all()
     serializer_class = PermissionChangeHistorySerializer
     permission_classes = [IsAuthenticated, IsSuperAdmin]
+
+# SHA-256 hashed reset tokens ensure raw tokens are never stored at rest
