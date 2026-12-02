@@ -36,3 +36,5 @@ class AuditLog(TimeStampedModel):
 
     def __str__(self):
         return f"[{self.created_at}] {self.actor_email} -> {self.action} on {self.resource}"
+
+# Composite audit query indexes optimize action and institution timeline filters
