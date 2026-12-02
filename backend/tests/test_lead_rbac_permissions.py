@@ -14,3 +14,9 @@ class LeadRBACPermissionTests(TestCase):
         self.assertIn("models.configure", sa.get_effective_permissions())
         self.assertNotIn("models.configure", aud.get_effective_permissions())
         self.assertIn("audit.view", aud.get_effective_permissions())
+
+    def test_permission_change_history_creation(self):
+        sa = User.objects.get(email="superadmin@fraudguard.io")
+        role = Role.objects.get(code="FRAUD_ANALYST")
+        rec = PermissionChangeHistory.objects.create(actor=sa, target_role=role, action="GRANT", details={"added": ["alerts.view"]})
+        self.assertEqual(rec.action, "GRANT")
