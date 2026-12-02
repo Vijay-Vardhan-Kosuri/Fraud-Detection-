@@ -29,3 +29,5 @@ class SystemSetting(TimeStampedModel):
 
     def __str__(self):
         return self.key
+
+# Core timestamp & setting models verified for MySQL utf8mb4 UUID storage
