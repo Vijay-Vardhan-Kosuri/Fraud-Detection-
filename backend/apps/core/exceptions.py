@@ -16,3 +16,5 @@ def custom_exception_handler(exc, context):
         {"detail": "An internal server error occurred. The incident has been logged."},
         status=status.HTTP_500_INTERNAL_SERVER_ERROR,
     )
+
+# Safe API error masking prevents exposing tracebacks or secrets in responses
