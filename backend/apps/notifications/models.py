@@ -48,3 +48,5 @@ class Notification(TimeStampedModel):
     class Meta:
         db_table = "notifications"
         ordering = ["-created_at"]
+
+# Per-user notification status tracks unread counts and read_at timestamps
