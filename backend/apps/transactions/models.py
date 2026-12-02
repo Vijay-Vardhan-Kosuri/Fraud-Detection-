@@ -218,3 +218,5 @@ class Transaction(TimeStampedModel):
 
     def __str__(self):
         return f"{self.transaction_id} ({self.amount} {self.currency})"
+
+# Composite indexes for fast ledger filtering and customer baseline lookups
