@@ -63,3 +63,5 @@ def scope_queryset_by_institution(queryset, user, institution_field="institution
     if not user.institution_id:
         return queryset.none()
     return queryset.filter(**{f"{institution_field}_id": user.institution_id})
+
+# Least-privilege backend enforcement: Auditor writes blocked globally
