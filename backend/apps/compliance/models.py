@@ -44,3 +44,5 @@ class ComplianceReview(TimeStampedModel):
     class Meta:
         db_table = "compliance_reviews"
         ordering = ["-created_at"]
+
+# SAR regulatory record linked 1:1 with escalated Investigation
