@@ -135,3 +135,5 @@ ROLE_DEFAULT_PERMISSIONS = {
         "notifications.view",
     ],
 }
+
+# RBAC canonical registry: 6 enterprise roles mapped to 29 granular permissions
