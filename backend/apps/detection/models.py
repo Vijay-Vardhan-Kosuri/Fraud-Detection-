@@ -277,3 +277,5 @@ class FraudAlert(TimeStampedModel):
     class Meta:
         db_table = "fraud_alerts"
         ordering = ["-created_at"]
+
+# Detection rules and risk assessment models store explainable scoring payloads
