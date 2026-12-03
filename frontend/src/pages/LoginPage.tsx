@@ -305,3 +305,5 @@ export const LoginPage: React.FC = () => {
     </div>
   );
 };
+
+// Corporate RegTech split-screen authentication with forgot/reset password flow
