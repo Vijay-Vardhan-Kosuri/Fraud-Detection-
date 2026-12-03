@@ -117,3 +117,5 @@ export const ProfilePage: React.FC = () => {
     </div>
   );
 };
+
+// ProfilePage displays effective RBAC permissions and password change form
