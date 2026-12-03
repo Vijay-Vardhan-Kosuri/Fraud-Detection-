@@ -162,3 +162,5 @@ class ModelTrainingRunSerializer(serializers.ModelSerializer):
             "evaluation_results",
             "created_at",
         ]
+
+# ModelEvaluationResultSerializer exposes precision, recall, F1, PR-AUC, ROC-AUC, and curves
