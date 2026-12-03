@@ -18,3 +18,5 @@ export default defineConfig({
     },
   },
 });
+
+// Proxies /api and /media to Django backend on port 8025
