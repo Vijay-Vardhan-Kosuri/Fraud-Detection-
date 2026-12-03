@@ -224,3 +224,5 @@ export const CustomersPage: React.FC<{ initialBehaviorMode?: boolean }> = ({ ini
     </div>
   );
 };
+
+// Renders customer spending cadence and baseline deviation telemetry via Recharts
