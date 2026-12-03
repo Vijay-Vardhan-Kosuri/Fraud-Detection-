@@ -184,3 +184,5 @@ export const CompliancePage: React.FC<{ reportsView?: boolean }> = ({ reportsVie
     </div>
   );
 };
+
+// AML compliance queue and regulatory SAR filing interface
