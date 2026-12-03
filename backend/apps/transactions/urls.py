@@ -8,3 +8,5 @@ router.register("imports", TransactionImportViewSet, basename="transaction-impor
 router.register("customers", CustomerViewSet, basename="customers")
 
 urlpatterns = [path("", include(router.urls))]
+
+# Routes: /records/, /imports/, /customers/
