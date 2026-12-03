@@ -21,3 +21,5 @@ class AuditLogViewSet(viewsets.ReadOnlyModelViewSet):
         if user.institution_id:
             return qs.filter(institution_id=user.institution_id)
         return qs.filter(actor=user)
+
+# AuditLogViewSet is ReadOnlyModelViewSet to guarantee immutable compliance logs
