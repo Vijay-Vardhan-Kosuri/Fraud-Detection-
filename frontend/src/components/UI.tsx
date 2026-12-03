@@ -167,3 +167,5 @@ export function formatINR(value: number | string, currency = 'INR'): string {
   const symbol = currency === 'INR' ? '₹' : currency === 'USD' ? '$' : `${currency} `;
   return `${symbol}${num.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 }
+
+// Enterprise UI primitives: zero emojis, crisp 1px borders, tabular numbers
