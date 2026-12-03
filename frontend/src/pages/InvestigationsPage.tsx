@@ -392,3 +392,5 @@ export const InvestigationsPage: React.FC<{ viewMode?: 'all' | 'assigned' | 'esc
     </div>
   );
 };
+
+// Supports Confirmed Fraud / Legitimate / Inconclusive closure and Compliance escalation
