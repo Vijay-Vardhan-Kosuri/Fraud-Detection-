@@ -318,3 +318,5 @@ class SystemSettingsView(APIView):
             metadata={"value": value},
         )
         return Response({"id": str(setting.id), "key": setting.key, "value": setting.value, "description": setting.description})
+
+# ReportExportView sets allow_auditor_write=True exclusively for read-only report downloads
