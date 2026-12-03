@@ -32,3 +32,5 @@ urlpatterns = [
     path("reset-password/", ResetPasswordView.as_view(), name="auth-reset-password"),
     path("", include(router.urls)),
 ]
+
+# Auth URL patterns: login, logout, token/refresh, me, change-password, forgot/reset-password
