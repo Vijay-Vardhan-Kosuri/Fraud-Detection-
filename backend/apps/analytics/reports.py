@@ -246,3 +246,5 @@ def export_pdf_response(title: str, headers: list[str], data: list[list], filena
     resp = HttpResponse(buf.getvalue(), content_type="application/pdf")
     resp["Content-Disposition"] = f'attachment; filename="{filename}.pdf"'
     return resp
+
+# Exports use csv, openpyxl (styled header row), and reportlab (landscape A4 table)
