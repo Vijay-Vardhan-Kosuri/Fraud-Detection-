@@ -294,3 +294,5 @@ export const AlertsPage: React.FC = () => {
     </div>
   );
 };
+
+// Alert triage modal supports assignment, comments, escalation, and investigation creation
