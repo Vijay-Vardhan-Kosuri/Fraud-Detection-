@@ -315,3 +315,5 @@ class InvestigationViewSet(viewsets.ModelViewSet):
             metadata={"outcome": outcome, "case_number": inv.case_number},
         )
         return Response(InvestigationSerializer(inv).data)
+
+# InvestigationViewSet syncs ground_truth_label and customer.is_flagged on final decision
