@@ -14,3 +14,5 @@ router.register("model-configs", ModelConfigurationViewSet, basename="model-conf
 router.register("models", ModelAnalyticsViewSet, basename="model-analytics")
 
 urlpatterns = [path("", include(router.urls))]
+
+# Detection routes: /rules/, /alerts/, /model-configs/, /models/
