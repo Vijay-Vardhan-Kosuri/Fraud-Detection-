@@ -355,3 +355,5 @@ export const DashboardPage: React.FC = () => {
     </div>
   );
 };
+
+// Renders 6 distinct role-tailored operational dashboards from live backend telemetry
