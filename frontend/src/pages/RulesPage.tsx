@@ -268,3 +268,5 @@ export const RulesPage: React.FC = () => {
     </div>
   );
 };
+
+// Enforces visual Global Lock for non-Super-Admin users on global platform rules
