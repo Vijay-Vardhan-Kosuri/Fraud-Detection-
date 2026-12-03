@@ -14,3 +14,5 @@ urlpatterns = [
     path("system-health/", SystemHealthView.as_view(), name="system-health"),
     path("system-settings/", SystemSettingsView.as_view(), name="system-settings"),
 ]
+
+# Analytics routes: dashboard, reports/summary, reports/export, system-health, system-settings
