@@ -84,3 +84,5 @@ export const RiskAnalysisPage: React.FC = () => {
     </div>
   );
 };
+
+// Compares Rule Engine, Isolation Forest, Random Forest, and XGBoost detector outputs
