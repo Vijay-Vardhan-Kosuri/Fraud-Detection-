@@ -117,3 +117,5 @@ export function App() {
 }
 
 export default App;
+
+// All application routes protected via RBAC ProtectedRoute guard
