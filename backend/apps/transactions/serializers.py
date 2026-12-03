@@ -131,3 +131,5 @@ class TransactionSerializer(serializers.ModelSerializer):
     def get_alert_id(self, obj):
         alert = getattr(obj, "fraud_alert", None)
         return str(alert.id) if alert else None
+
+# TransactionSerializer embeds explainable FraudRiskAssessment and alert reference
