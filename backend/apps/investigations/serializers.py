@@ -96,3 +96,5 @@ class InvestigationSerializer(serializers.ModelSerializer):
     def get_compliance_decision(self, obj):
         cr = getattr(obj, "compliance_review", None)
         return cr.decision if cr else None
+
+# InvestigationSerializer nests notes, evidence_items, history timeline, and compliance status
