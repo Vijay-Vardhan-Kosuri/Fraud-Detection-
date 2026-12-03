@@ -277,3 +277,5 @@ export const ImportTransactionsPage: React.FC = () => {
     </div>
   );
 };
+
+// Validates CSV/Excel files via /transactions/records/preview_import/ prior to ingestion
