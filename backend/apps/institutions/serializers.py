@@ -37,3 +37,5 @@ class InstitutionSerializer(serializers.ModelSerializer):
 
     def get_suspicious_count(self, obj):
         return obj.transactions.filter(risk_level__in=["HIGH", "CRITICAL"]).count()
+
+# InstitutionSerializer exposes live user, transaction, and suspicious counts
