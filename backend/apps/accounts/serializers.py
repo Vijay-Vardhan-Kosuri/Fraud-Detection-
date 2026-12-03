@@ -151,3 +151,5 @@ class PermissionChangeHistorySerializer(serializers.ModelSerializer):
             "details",
             "created_at",
         ]
+
+# Backend serializer contract: UserSerializer exposes sorted effective_permissions
