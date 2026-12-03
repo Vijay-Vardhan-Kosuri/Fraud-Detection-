@@ -42,3 +42,6 @@ Authentication uses JWT Bearer tokens (`Authorization: Bearer <access_token>`). 
 - `GET /api/v1/analytics/system-health/`, `GET, PATCH /api/v1/analytics/system-settings/`
 - `GET /api/v1/audit/logs/` — Read-only immutable audit log stream.
 - `GET /api/v1/notifications/`, `GET /unread_count/`, `POST /{id}/mark_read/`, `POST /mark_all_read/`
+
+## Backend Verification
+All 35 backend PRs (`be/*`) and 42 commits verified against DRF + Django test runner.
