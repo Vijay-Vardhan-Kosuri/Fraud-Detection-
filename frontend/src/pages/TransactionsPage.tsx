@@ -423,3 +423,5 @@ export const TransactionsPage: React.FC = () => {
     </div>
   );
 };
+
+// Responsive overflow-x-auto ledger table and inline error alert handling

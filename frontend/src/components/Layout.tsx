@@ -372,3 +372,5 @@ export const Layout: React.FC = () => {
     </div>
   );
 };
+
+// Responsive mobile sidebar drawer + sticky top navigation bar
