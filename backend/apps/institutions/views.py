@@ -60,3 +60,5 @@ class InstitutionViewSet(viewsets.ModelViewSet):
             resource_id=str(inst.id),
             institution=inst,
         )
+
+# InstitutionViewSet enforces tenant isolation and threshold-only updates for Institution Admins
