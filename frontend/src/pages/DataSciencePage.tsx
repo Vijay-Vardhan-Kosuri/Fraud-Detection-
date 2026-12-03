@@ -462,3 +462,5 @@ export const DataSciencePage: React.FC<{ tab?: 'analytics' | 'comparison' | 'con
     </div>
   );
 };
+
+// Hosts Analytics, Benchmark Comparison, Model Configuration, and Training History tabs
