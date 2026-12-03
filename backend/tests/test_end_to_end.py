@@ -198,3 +198,5 @@ class FraudGuardEndToEndTests(APITestCase):
         health = super_admin.get("/api/v1/analytics/system-health/")
         self.assertEqual(health.status_code, 200)
         self.assertGreaterEqual(health.data["counts"]["institutions"], 3)
+
+# Covers all 14 end-to-end institutional onboarding, import, detection, investigation, SAR, and export flows
