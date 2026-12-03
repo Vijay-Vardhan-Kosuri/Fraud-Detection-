@@ -6,3 +6,5 @@ router = DefaultRouter()
 router.register("cases", InvestigationViewSet, basename="investigations")
 
 urlpatterns = [path("", include(router.urls))]
+
+# Investigation endpoints mounted at /api/v1/investigations/cases/
