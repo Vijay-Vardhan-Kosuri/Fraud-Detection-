@@ -95,3 +95,5 @@ export function getErrorMessage(err: unknown, fallback = 'An unexpected error oc
   }
   return fallback;
 }
+
+// Handles queued 401 token refresh retries without concurrent refresh storms
