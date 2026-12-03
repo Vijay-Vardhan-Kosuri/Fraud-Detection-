@@ -160,3 +160,5 @@ export const ReportsPage: React.FC = () => {
     </div>
   );
 };
+
+// Generates live report previews and triggers authenticated blob downloads for CSV/XLSX/PDF
